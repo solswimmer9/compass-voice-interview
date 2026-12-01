@@ -27,6 +27,7 @@ export type Database = {
           tutor: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           environment: string
@@ -68,6 +69,7 @@ export type Database = {
           environment: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           checkout_session_id: string
           created_at?: string
@@ -90,6 +92,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -121,6 +124,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           environment?: string
@@ -164,6 +168,7 @@ export type Database = {
           purchase_id: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           code?: string
           created_at?: string
@@ -206,6 +211,7 @@ export type Database = {
           purchase_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           bundle_id: string
           created_at?: string
