@@ -41,6 +41,7 @@ import stateApology from "./state-apology.ts";
 import tellingTheTruth from "./telling-the-truth.ts";
 import testingElectionCauses from "./testing-election-causes.ts";
 import ticketPricesFair from "./ticket-prices-fair.ts";
+import trustPeopleVsGovernment from "./trust-people-vs-government.ts";
 import welfareCutsFair from "./welfare-cuts-fair.ts";
 import whatIsAProblem from "./what-is-a-problem.ts";
 
@@ -83,6 +84,7 @@ export const PPE_CARDS: TopicCard[] = [
   tellingTheTruth,
   testingElectionCauses,
   ticketPricesFair,
+  trustPeopleVsGovernment,
   welfareCutsFair,
   whatIsAProblem,
 ];
